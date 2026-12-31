@@ -16,6 +16,7 @@
     "login",
     "authentication",
     "oauth",
+    "anyoauth",
     "plugin",
     "auth0",
     "arcgisonline",
