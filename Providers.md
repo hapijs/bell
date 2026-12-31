@@ -6,6 +6,29 @@ Each provider may specify configuration options that are unique. Any of these un
 documented here and must be provided during strategy creation. See the [API Documentation](API.md)
 for all other options.
 
+### AnyOAuth
+
+[Provider Documentation](https://anyoauth.com/docs/integrations/)
+
+- `scope`: No default scope
+- `config`: not applicable
+- `auth`: https://api.anyoauth.com/authorize
+- `token`: https://api.anyoauth.com/v1/token
+- Uses PKCE (`S256`) and sends the client credentials in the token request parameters.
+- `providerParams` may include `{ provider: 'google' }` or `{ provider: 'github' }` to pick the upstream identity provider; when omitted, AnyOAuth uses the project's default provider.
+
+The default profile response will look like this:
+
+```javascript
+credentials.profile = {
+    id: profile.subject,
+    username: profile.username,
+    displayName: profile.name ?? profile.username ?? profile.email ?? profile.subject,
+    email: profile.email,
+    raw: profile
+};
+```
+
 ### ArcGIS Online
 
 [Provider Documentation](http://resources.arcgis.com/en/help/arcgis-rest-api/index.html#//02r30000009z000000)

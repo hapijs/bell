@@ -1,7 +1,7 @@
 
 ### Introduction
 
-**bell** ships with built-in support for authentication using `ArcGIS Online`, `Auth0`, `AzureAD`,
+**bell** ships with built-in support for authentication using `AnyOAuth`, `ArcGIS Online`, `Auth0`, `AzureAD`,
 `BitBucket`, `Cognito`, `DigitalOcean`, `Discord`, `Dropbox`, `Facebook`, `Fitbit`, `Foursquare`,
 `GitHub`, `GitLab`, `Google Plus`, `Google`, `Instagram`, `LinkedIn`, `Medium`, `Meetup`,
 `Nest`, `Office365`, `Okta`, `Phabricator`, `Pingfed`, `Pinterest`, `Reddit`, `Salesforce`, `Slack`,
@@ -177,7 +177,7 @@ internals.start();
 
 The `server.auth.strategy()` method requires the following strategy options:
 
-- `provider` - the name of the third-party provider (`'auth0'`, `'azure'`, `'bitbucket'`,
+- `provider` - the name of the third-party provider (`'anyoauth'`, `'auth0'`, `'azure'`, `'bitbucket'`,
   `'dropbox'`, `'facebook'`, `'fitbit'`, `'foursquare'`, `'github'`, `'google'`, `'googleplus'`,
   `'instagram'`, `'linkedin'`, `'live'`, `'twitter'`, `'vk'`, `'arcgisonline'`, `'yahoo'`,
   `'nest'`, `'phabricator'`, `'pinterest'`) or an object containing a custom

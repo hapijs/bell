@@ -10,6 +10,7 @@ export interface StringLikeMap {
     [key: string]: string | number;
 }
 export type Provider =
+    | 'anyoauth'
     | 'arcgisonline'
     | 'auth0'
     | 'azure'
